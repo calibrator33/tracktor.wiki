@@ -40,4 +40,5 @@
 Контакты с разработчиком
 
 e-mail: 	[calibrator33@yandex.ru](mailto:calibrator33@yandex.ru)
+
 Поддержка в Telegram: https://t.me/tracktor33
